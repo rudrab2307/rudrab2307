@@ -1,4 +1,13 @@
 ## Hi there 👋
+I am Rudra and I am a sophomore student at Indian Institute Of Technology Ropar, India.
+I am pursuing B.Tech in Computer Science and Engineering.
+I want develop fundamental understanding of the tech field and want to work on different work domains and contribute and learn the doamins through open siource projects, ressources available on the platform.
+You can contact me at below mentioned handles:
+Email: rudrabharti2307@gmail.com
+LinkedIn: www.linkedin.com/in/rudra-51451a297
+Instagram: https://www.instagram.com/_venommaster_
+
+
 
 <!--
 **rudrab2307/rudrab2307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
